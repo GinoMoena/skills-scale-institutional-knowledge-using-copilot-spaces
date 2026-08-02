@@ -45,6 +45,7 @@ OctoAcme embeds quality across the lifecycle rather than as an end-stage gate:
 - [OctoAcme — Release & Deployment Guide](octoacme-release-and-deployment.md)
 - [OctoAcme — Retrospective & Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md)
 - [OctoAcme Personas & Roles](octoacme-roles-and-personas.md)
+- [OctoAcme — Handoffs & Accountability Checklist](octoacme-handoffs-and-accountability-checklist.md)
 
 ## Maintenance Guidance
 
